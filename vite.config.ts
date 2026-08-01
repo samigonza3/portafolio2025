@@ -1,12 +1,1 @@
-import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
-
-// https://vitejs.dev/config/
-export default defineConfig({
-  plugins: [react()],
-  base: '/',
-   
-  optimizeDeps: {
-    exclude: ['lucide-react'],
-  },
-});
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/Blog.tsx","./src/components/BlogPost.tsx","./src/components/GoogleAdsChecklist.tsx","./src/data/posts.ts"],"version":"5.9.3"}
